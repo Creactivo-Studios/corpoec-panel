@@ -1,0 +1,2 @@
+# CorpoEC Panel Operativo B2B
+Aplicación interna privada de gestión de prospectos B2B, seguimiento multicanal (correo y WhatsApp), licitaciones corporativas y monitoreo de bases de datos PostgreSQL. Acceso restringido al equipo autorizado de CorpoEC.
